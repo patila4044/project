@@ -1,0 +1,42 @@
+/*universal selector*/
+*{
+    background-color: blueviolet;
+}
+/*Element selector*/
+h1{
+    color:blue;
+    font-size: 36px;
+    text-align: center;
+}
+/*class selector*/
+.box{
+    height:100px;
+    width: 100px;
+    border:1px solid black;
+    font-size: 4em;
+    text-align: center;
+    border-radius: 50px;
+}
+P{
+    background-color: white;
+    padding: 10px;
+    font-family:Impact,haettenschwiler,'Arial Narrow Bold';
+    line-height: 60px;
+}
+
+/* id selector */
+#box1{
+    background: crimson;
+}
+#box2{
+    background-color: hotpink;
+}
+#box3{
+    background-color: aqua;
+}
+#box4{
+    background-color: darkgoldenrod;
+}
+#box5{
+    background-color: burlywood;
+}
